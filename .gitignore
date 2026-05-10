@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual envs
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Local backup folder (not for sharing)
+results_backup/
+
+# Assignment specification PDF (copyright — not redistributed)
+MLCB2026_Assignment2.pdf
+
+# Local sanity-check script
+sanity_check.py
+
+# NOTE: results/*.pkl and models/*.pkl ARE tracked
+# (small files, needed for reproducibility and competition submission)
